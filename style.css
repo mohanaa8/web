@@ -1,0 +1,66 @@
+@font-face {
+  font-family: vazir;
+  src: url('font/vazir/eot/Vazir-Medium-FD.eot');
+  src: url('font/vazir/eot/Vazir-Medium-FD.eot?#iefix') format('FontName-opentype'),
+       url('font/vazir/woff/Vazir-Medium-FD.woff') format('woff'),
+       url('font/vazir/woff2/Vazir-Medium-FD.woff2') format('woff2'),
+       url('font/vazir/Fd/Vazir-Medium-FD.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+body{
+    font-family: vazir;
+}
+.container{
+    max-width: 1039px;
+    margin: 0 auto;
+}
+header .menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+header .logo{
+    display: flex;
+    gap: 8px;
+}
+header .logo svg{
+    margin-top: 13px;
+}
+header .logo h3{
+    color: #40B0EF;
+    width: 88px;
+}
+nav .svg{
+    opacity: 0;
+    transition: all 0.7s;
+}
+nav :hover .svg{
+    opacity: 1;
+}
+
+nav .page{
+    color: #0077BA;
+}
+nav a{
+    color: #3E4045;
+    text-decoration: none;
+
+    transition: all 0.7s;
+    margin: 0 8px;
+}
+nav a:hover{
+    color:#0077BA;
+}
+.icon .svg1{
+    width: 22px;
+    height: 23px;
+}
+.icon .svg2{
+    display: none;
+}
+main .baner{
+    background-color: #F8F9FD;
+    height: 432px;
+}
