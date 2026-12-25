@@ -104,3 +104,8 @@ main .baner .icon{
     margin-right: 490px;
     margin-top: 399px;
 }
+main .photos{
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
