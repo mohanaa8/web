@@ -209,3 +209,24 @@ main .project-video-list a svg{
 main .project-video-list a{
     text-decoration: none;
 }
+ 
+ .stats-section img{
+    width: 100%;
+    height: 221px;
+    margin-top: 60px;
+   position: relative;
+}
+.stats-section .stats{
+    display: flex;
+    gap: 140px;
+    padding: 50px 30px;
+    position: absolute;
+    margin-top: -230px;
+    color: #FFFFFF;
+    font-size: 25px;
+    background-color: #407BFFD9;
+    height: 121px;
+}
+.stats-section .stats h3{
+    margin-top: 45px;
+}
