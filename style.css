@@ -173,31 +173,29 @@ main .video-box{
 }
 main .project-video-list .daria{
     position: absolute;
-    margin-top: -150px;
-    margin-right: 150px;
+    margin-top: -195px;
+    margin-right: 100px;
 }
 main .project-video-list .daria h2{
-    margin-right: -40px;
+    
     font-size: 26px;
     color: #FFFFFF;
 }
 main .project-video-list .daria2{
     position: absolute;
-    margin-top: -150px;
-    margin-right: 505px;
+    margin-top: -195px;
+    margin-right: 455px;
 }
 main .project-video-list .daria2 h2{
-    margin-right: -40px;
     font-size: 26px;
     color: #FFFFFF;
 }
 main .project-video-list .daria3{
     position: absolute;
-    margin-top: -150px;
-    margin-right: 860px;
+    margin-top: -195px;
+    margin-right: 810px;
 }
 main .project-video-list .daria3 h2{
-    margin-right: -40px;
     font-size: 26px;
     color: #FFFFFF;
 }
@@ -207,4 +205,7 @@ main .project-video-list a{
 main .project-video-list a svg{
     margin-top: 50px;
     margin-right: 46%;
+}
+main .project-video-list a{
+    text-decoration: none;
 }
