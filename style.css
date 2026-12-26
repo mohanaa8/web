@@ -230,3 +230,64 @@ main .project-video-list a{
 .stats-section .stats h3{
     margin-top: 45px;
 }
+main .team-section .members{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    margin-top: 60px;
+}
+main .cards{
+    display: flex;
+    gap: 25px;
+    margin-top: 50px;
+}
+main .cards .card{
+    width: 100%;
+    height: 356px;
+    border: 1px solid #FFFFFF;
+    border-radius: 22px;
+    box-shadow: 0px 0px 25px 0px #95959540;
+    padding: 20px;
+}
+main .cards .card img{
+    width: 100%;
+}
+.cards .profile-img .overlay{
+    position: absolute;
+    margin-top: -214px;
+    opacity: 0;
+    transition: all 0.7s;
+}
+.cards .profile-img:hover .overlay{
+    opacity: 1;
+    background: #4981FFD9;
+    border-radius: 21px;
+    padding: 62px 44px 59px 45px;
+    
+}
+main .card .overlay .icon{
+    display: flex;
+    gap: 30px;
+    
+}
+.cards .icon a{
+    text-decoration: none;
+    text-align: center;
+    align-items: center;
+}
+.overlay p{
+    color: white;
+    text-align: center;
+}
+main .card h2{
+    font-size: 27px;
+    color: #262727;
+    text-align: center;
+}
+main .card .p{
+    font-size: 20px;
+    color: #262727;
+    text-align: center;
+}
